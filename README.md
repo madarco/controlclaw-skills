@@ -1,8 +1,22 @@
-# ControlClaw skills
+<h1 align="center">
+  <a href="https://github.com/madarco/controlclaw"><img src="https://raw.githubusercontent.com/madarco/controlclaw/main/apps/saas/public/favicon.svg" alt="ControlClaw" width="56" valign="middle" /></a> ControlClaw skills
+</h1>
 
-Agent skills for [ControlClaw](https://github.com/madarco/controlclaw), the open-source AI firewall
-for OpenClaw, and [ControlClaw cloud](https://controlclaw.com). Each skill walks an agent (OpenClaw,
-Claude Code or any agent that reads `SKILL.md`) through a setup task around ControlClaw.
+<p align="center">
+  <a href="https://github.com/madarco/controlclaw-skills"><img src="https://img.shields.io/github/stars/madarco/controlclaw-skills?style=flat&amp;label=%E2%98%85&amp;color=2f5bd6" alt="GitHub stars" /></a>
+  <a href="https://clawhub.ai/madawaldos/controlclaw-firewall"><img src="https://img.shields.io/badge/ClawHub-controlclaw--firewall-2f5bd6?style=flat" alt="controlclaw-firewall on ClawHub" /></a>
+  <a href="https://x.com/madarco"><img src="https://img.shields.io/badge/X-000000?logo=x&amp;logoColor=white" alt="Follow @madarco on X" /></a>
+</p>
+
+<h2 align="center">Let your agent set up<br/>the AI firewall for OpenClaw.</h2>
+
+<p align="center">
+  Skills for <a href="https://github.com/madarco/controlclaw">ControlClaw</a>, the open-source AI firewall for OpenClaw, and <a href="https://controlclaw.com">ControlClaw cloud</a>. Each one walks OpenClaw, Claude Code or any agent that reads <code>SKILL.md</code> through one setup task around ControlClaw.
+</p>
+
+<h3 align="center"><a href="#in-openclaw"><ins>Install in OpenClaw</ins></a> &nbsp;·&nbsp; <a href="#in-claude-code-and-other-agents"><ins>Install in Claude Code</ins></a> &nbsp;·&nbsp; <a href="https://github.com/madarco/controlclaw"><ins>ControlClaw on GitHub →</ins></a></h3>
+
+## Skills
 
 | Skill | What it does |
 | --- | --- |
